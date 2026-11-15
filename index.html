@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080e1a">
+  <title>Embossed Text Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Embossed Text Animation</h1>
+
+    <section class="showcase" aria-label="Embossed text animation examples">
+      <div class="preview-panel">
+        <div class="panel-heading">
+          <span>LIVE PREVIEW</span>
+          <span class="counter" id="counter">01 / 05</span>
+        </div>
+        <div class="preview-stage" id="previewStage">
+          <div class="demo-text anim-1" id="demoText">EMBOSS</div>
+        </div>
+      </div>
+
+      <div class="code-panel">
+        <div class="code-heading">
+          <span>CSS CODE</span>
+          <button class="copy-btn" id="copyBtn" type="button">COPY CSS</button>
+        </div>
+        <pre><code id="codeOutput"></code></pre>
+      </div>
+
+      <nav class="controls" aria-label="Choose animation">
+        <button class="arrow-btn" id="prevBtn" type="button" aria-label="Previous animation">←</button>
+        <div class="number-buttons" id="numberButtons">
+          <button class="number-btn active" type="button" data-index="0">01</button>
+          <button class="number-btn" type="button" data-index="1">02</button>
+          <button class="number-btn" type="button" data-index="2">03</button>
+          <button class="number-btn" type="button" data-index="3">04</button>
+          <button class="number-btn" type="button" data-index="4">05</button>
+        </div>
+        <button class="arrow-btn" id="nextBtn" type="button" aria-label="Next animation">→</button>
+      </nav>
+    </section>
+    <p class="footnote">SELECT A NUMBER OR USE THE ARROWS TO EXPLORE ALL 5 EFFECTS</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
